@@ -20,22 +20,12 @@ const puzzles = [
     ["Not good", "assets/bad.png", "BAD"]
 ]
 
-// let prompt = document.getElementById('prompt');
-// let puzzle = document.getElementById('puzzle');
-// let submit = document.getElementById('submit');
-
-// submit.addEventListener('click', function() {
-//     let randPuzzle = Math.floor(Math.random() * (puzzles.length + 1))
-//     prompt.textContent = puzzles[randPuzzle][0];
-//     document.getElementById("puzzle").src = puzzles[randPuzzle][1];
-// });
-
 let score = document.getElementById('score');
 let correctPuzzles = 0;
 let prompt = document.getElementById('prompt');
 let puzzle = document.getElementById('puzzle');
 let submit = document.getElementById('submit');
-let puzzleAnswer = document.getElementById('puzzleAnswer')
+let puzzleAnswer = document.getElementById('puzzleAnswer');
 
 let randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
 let puzzleSubmitted = false;
@@ -44,16 +34,6 @@ document.addEventListener("DOMContentLoaded", () => {
     getPuzzle(randPuzzle);
     playGame();
 });
-
-// function markPuzzleSubmitted() {
-//     prompt.textContent = "marking puzzle submitted";
-//     puzzleSubmitted = true;
-// }
-
-// submit.addEventListener("click", () => {
-//     prompt.textContent = "marking puzzle submitted";
-//     puzzleSubmitted = true;
-// });
 
 submit.addEventListener("click", () => {
     let formattedPuzzleAnswer = puzzleAnswer.value.trim().toUpperCase().replaceAll(' ', '');
@@ -67,42 +47,13 @@ submit.addEventListener("click", () => {
     getPuzzle(randPuzzle);
 });
 
-// function playGame() {
-//     for (i = 0; i < 5; i++) {
-//         puzzleSubmitted = false;
-//         randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
-//         getPuzzle(randPuzzle);
-
-//         // if (puzzleSubmitted) {
-//         //     prompt.textContent = "IN HERE";
-//         //     let formattedPuzzleAnswer = puzzleAnswer.value.trim().toUpperCase().replaceAll(' ', '');
-//         //     if (formattedPuzzleAnswer == puzzles[randPuzzle][2]) {
-//         //         score.textContent = Number(score.value) + 1;
-//         //     }
-//         // }
-//     }
-        
-//     //prompt.textContent = "Played 5 puzzles!";
-// }
-
 function getPuzzle(randPuzzle) {
+
     puzzleSubmitted = false;
 
-    // puzzleAnswer.value = "";
+    puzzleAnswer.value = "";
     // puzzleAnswer.focus();
 
     prompt.textContent = puzzles[randPuzzle][0];
     document.getElementById("puzzle").src = puzzles[randPuzzle][1];
 }
-
-// function getPuzzle(randPuzzle) {
-//     prompt.textContent = puzzles[randPuzzle][0];
-//     document.getElementById("puzzle").src = puzzles[randPuzzle][1];
-// }
-
-// submit.addEventListener('click', checkPuzzleSubmitted());
-
-// submit.addEventListener('click', function() {
-//     prompt.textContent = "CLICKED SUBMIT";
-//     puzzleSubmitted = true;
-// });
