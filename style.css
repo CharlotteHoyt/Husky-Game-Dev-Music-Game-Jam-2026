@@ -3,3 +3,33 @@ html {
     height: 100%;
     width: 100%;
 }
+
+.memoryGameButtonPhoto {
+    height: 120px;
+    width: auto;
+}
+
+.memoryGameButton {
+    background-color: transparent;
+    border: none;
+}
+
+#flute:active {
+    border-color: #ff3131;
+    box-shadow: 0 0 50px 15px #ff3131;
+}
+
+#maracas:active {
+    border-color: #ffc700;
+    box-shadow: 0 0 50px 15px #ffc700;
+}
+
+#piano:active {
+    border-color: #00bf63;
+    box-shadow: 0 0 50px 15px #00bf63;
+}
+
+#violin:active {
+    border-color: #38b6ff;
+    box-shadow: 0 0 50px 15px #38b6ff;
+}
