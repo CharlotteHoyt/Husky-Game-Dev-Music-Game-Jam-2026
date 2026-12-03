@@ -1,0 +1,1 @@
+document.getElementById("test").textContent = "Music Memory Game JS test successful!";
