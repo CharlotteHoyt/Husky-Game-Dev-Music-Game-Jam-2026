@@ -30,33 +30,43 @@ let puzzlesPlayed = 0;
 
 document.addEventListener("DOMContentLoaded", () => {
     puzzleNumber = getUniquePuzzle();
+    console.log("puzzles.length= " + puzzles.length);
 });
 
-submit.addEventListener("click", () => {
-    if (puzzlesPlayed >= 5) {
-        prompt.textContent = "5 puzzles played, game over!"
-        document.getElementById('puzzle').style.display = 'none';
-        document.getElementById('submit').style.display = 'none';
-        document.getElementById('puzzleAnswer').style.display = 'none';
-    } else {
-        puzzlesPlayed++;
-
-        let formattedPuzzleAnswer = puzzleAnswer.value.trim().toUpperCase().replaceAll(' ', '');
-        if (formattedPuzzleAnswer == puzzles[puzzleNumber][2]) {
-            correctPuzzles++;
-            let scoreLabel = "Score: "
-            score.textContent = scoreLabel + correctPuzzles;
-        }
-
-        puzzleNumber = getUniquePuzzle();
-    }
-});
+function displayEndScreen() {
+    document.getElementById('gameOver').style.display = 'block';
+    document.getElementById('prompt').style.display = 'none';
+    document.getElementById('puzzle').style.display = 'none';
+    document.getElementById('submit').style.display = 'none';
+    document.getElementById('puzzleAnswer').style.display = 'none';
+}
 
 function getUniquePuzzle() {
-    let randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
+    if (puzzlesPlayed >= 5) {
+        displayEndScreen();
+        // prompt.textContent = "5 puzzles played, game over!"
+        // document.getElementById('puzzle').style.display = 'none';
+        // document.getElementById('submit').style.display = 'none';
+        // document.getElementById('puzzleAnswer').style.display = 'none';
+    }
 
-    while (puzzles[randPuzzle][3] == true) {
-        randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
+    // let randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
+    let randPuzzle = Math.floor(Math.random() * puzzles.length);
+    let checkedPuzzles = 1;
+
+    console.log("randPuzzle = " + randPuzzle);
+
+    while (puzzles[randPuzzle][3] == true && checkedPuzzles < puzzles.length) {
+        // checkedPuzzles++;
+        console.log("randPuzzleInLoop = " + randPuzzle);
+        console.log("checkedPuzzles = " + checkedPuzzles);
+        // randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
+        randPuzzle = Math.floor(Math.random() * puzzles.length);
+        checkedPuzzles++;
+    }
+
+    if (checkedPuzzles >= puzzles.length) {
+        return 0;
     }
 
     puzzles[randPuzzle][3] = true;
@@ -69,15 +79,57 @@ function getUniquePuzzle() {
     return randPuzzle;
 }
 
-function getPuzzle(randPuzzle) {
-    while (puzzles[randPuzzle][3] == true) {
-        randPuzzle = Math.floor(Math.random() * (puzzles.length));
+submit.addEventListener("click", () => {
+    // puzzlesPlayed++;
+
+    if (puzzlesPlayed >= 5) {
+        displayEndScreen();
+        // prompt.textContent = "5 puzzles played, game over!"
+        // document.getElementById('puzzle').style.display = 'none';
+        // document.getElementById('submit').style.display = 'none';
+        // document.getElementById('puzzleAnswer').style.display = 'none';
+    } else {
+        puzzlesPlayed++;
+        console.log("puzzlesPlayed = " + puzzlesPlayed);
+
+        let formattedPuzzleAnswer = puzzleAnswer.value.trim().toUpperCase().replaceAll(' ', '');
+        if (formattedPuzzleAnswer == puzzles[puzzleNumber][2]) {
+            correctPuzzles++;
+            console.log("correctPuzzles = " + correctPuzzles);
+            let scoreLabel = "Score: "
+            score.textContent = scoreLabel + correctPuzzles;
+        }
+
+        puzzleNumber = getUniquePuzzle();
     }
+});
 
-    puzzles[randPuzzle][3] = true;
-    puzzleSubmitted = false;
-    puzzleAnswer.value = "";
+// function getUniquePuzzle() {
+//     let randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
 
-    prompt.textContent = puzzles[randPuzzle][0];
-    document.getElementById("puzzle").src = puzzles[randPuzzle][1];
-}
+//     while (puzzles[randPuzzle][3] == true) {
+//         randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
+//     }
+
+//     puzzles[randPuzzle][3] = true;
+//     puzzleSubmitted = false;
+//     puzzleAnswer.value = "";
+
+//     prompt.textContent = puzzles[randPuzzle][0];
+//     document.getElementById("puzzle").src = puzzles[randPuzzle][1];
+
+//     return randPuzzle;
+// }
+
+// function getPuzzle(randPuzzle) {
+//     while (puzzles[randPuzzle][3] == true) {
+//         randPuzzle = Math.floor(Math.random() * (puzzles.length));
+//     }
+
+//     puzzles[randPuzzle][3] = true;
+//     puzzleSubmitted = false;
+//     puzzleAnswer.value = "";
+
+//     prompt.textContent = puzzles[randPuzzle][0];
+//     document.getElementById("puzzle").src = puzzles[randPuzzle][1];
+// }
