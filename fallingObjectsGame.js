@@ -97,20 +97,3 @@ function countdown() {
 }
 
 countdown();
-
-
-
-
-// thisBox.data("test", Math.round(Math.random())) {
-//     if (thisBox.data("test")) {
-//         thisBox.css({"background": "url('http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Frankenstein-icon.png')", "background-size":"contain"});
-//     } else {
-//         thisBox.css({"background": "url('http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Scream-icon.png')", "background-size":"contain"});
-//     }
-// }
-
-// $(".game").append(thisBox);
-
-// setTimeout(function() {
-//     thisBox.addClass("move");
-// }, random(0, 5000));
