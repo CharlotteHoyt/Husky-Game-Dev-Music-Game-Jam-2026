@@ -30,7 +30,6 @@ let puzzlesPlayed = 0;
 
 document.addEventListener("DOMContentLoaded", () => {
     puzzleNumber = getUniquePuzzle();
-    console.log("puzzles.length= " + puzzles.length);
 });
 
 function displayEndScreen() {
@@ -50,11 +49,11 @@ function getUniquePuzzle() {
     let randPuzzle = Math.floor(Math.random() * puzzles.length);
     let checkedPuzzles = 1;
 
-    console.log("randPuzzle = " + randPuzzle);
+    // console.log("randPuzzle = " + randPuzzle);
 
     while (puzzles[randPuzzle][3] == true && checkedPuzzles < puzzles.length) {
-        console.log("randPuzzleInLoop = " + randPuzzle);
-        console.log("checkedPuzzles = " + checkedPuzzles);
+        // console.log("randPuzzleInLoop = " + randPuzzle);
+        // console.log("checkedPuzzles = " + checkedPuzzles);
         // randPuzzle = Math.floor(Math.random() * (puzzles.length + 1));
         randPuzzle = Math.floor(Math.random() * puzzles.length);
         checkedPuzzles++;
@@ -79,12 +78,12 @@ submit.addEventListener("click", () => {
         displayEndScreen();
     } else {
         puzzlesPlayed++;
-        console.log("puzzlesPlayed = " + puzzlesPlayed);
+        // console.log("puzzlesPlayed = " + puzzlesPlayed);
 
         let formattedPuzzleAnswer = puzzleAnswer.value.trim().toUpperCase().replaceAll(' ', '');
         if (formattedPuzzleAnswer == puzzles[puzzleNumber][2]) {
             correctPuzzles++;
-            console.log("correctPuzzles = " + correctPuzzles);
+           //  console.log("correctPuzzles = " + correctPuzzles);
             let scoreLabel = "Score: "
             score.textContent = scoreLabel + correctPuzzles;
         }
