@@ -7,14 +7,8 @@ function random(min, max) {
 
 function setBG() {
     if (Math.round(Math.random())) {
-        // return "assets/record.png";
-        // return "http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Frankenstein-icon.png";
-        // return "https://icons.iconarchive.com/icons/iconcubic/soviet/128/Device-CDR-icon.png";
         return "assets/record.png";
     } else {
-        // return "assets/brokenRecord.png";
-        // return "http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Scream-icon.png";
-        // return "https://icons.iconarchive.com/icons/custom-icon-design/pretty-office-8/256/Sound-off-icon.png";
         return "assets/brokenRecord.png";
     }
 }
@@ -28,22 +22,10 @@ function dropBox() {
         style: "width:" + size + "px; height:" + size + "px; left:" + length + "px; transition: transform " + velocity + "ms linear;" 
     });
 
-    // thisBox.data("test", Math.round(Math.random())) {
-    //     if (thisBox.data("test")) {
-    //         thisBox.css({"background": "url('http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Frankenstein-icon.png')", "background-size":"contain"});
-    //     } else {
-    //         thisBox.css({"background": "url('http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Scream-icon.png')", "background-size":"contain"});
-    //     }
-    // }
-
     thisBox.data("test", Math.round(Math.random()));
     if (thisBox.data("test")) {
-        // thisBox.css({"background": "url('http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Frankenstein-icon.png')", "background-size":"contain"});
-        // thisBox.css({"background": "url('https://icons.iconarchive.com/icons/iconcubic/soviet/128/Device-CDR-icon.png')", "background-size":"contain"});
         thisBox.css({"background": "url('assets/record.png')", "background-size":"contain"});
     } else {
-        // thisBox.css({"background": "url('http://icons.iconarchive.com/icons/hopstarter/halloween-avatars/128/Scream-icon.png')", "background-size":"contain"});
-        // thisBox.css({"background": "url('https://icons.iconarchive.com/icons/custom-icon-design/pretty-office-8/256/Sound-off-icon.png')", "background-size":"contain"});
         thisBox.css({"background": "url('assets/brokenRecord.png')", "background-size":"contain"});
     }
 
