@@ -51,7 +51,7 @@ function dropBox() {
 
     thisBox.one("webkitTransitionEnd otransitionend OTransitionEnd msTransitionEnd transitionend", 
                 function(event) {
-                $this.remove();
+                $(this).remove();
     });
 }
 
@@ -59,7 +59,7 @@ for (i = 0; i < 10; i++) {
     dropBox();
 }
 
-$document.on('click', '.box', function() {
+$(document).on('click', '.box', function() {
     if($(this).data("test")) {
         score += 1;
     } else {
@@ -85,7 +85,7 @@ function countdown() {
         counter.innerHTML = (seconds < 10 ? "0" : "") + String(seconds) + "S";
         if (seconds > 0) {
             setTimeout(tick, 1000);
-            draw(); 
+            // draw(); 
             update();
         } else {
             alert("Game Over!");
