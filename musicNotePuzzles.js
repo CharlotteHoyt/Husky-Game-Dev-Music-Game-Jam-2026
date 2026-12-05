@@ -75,7 +75,7 @@ function getUniquePuzzle() {
 }
 
 submit.addEventListener("click", () => {
-    if (puzzlesPlayed >= 5) {
+    if (puzzlesPlayed > 5) {
         displayEndScreen();
     } else {
         puzzlesPlayed++;
