@@ -153,21 +153,53 @@ function pickRandomInstrument() {
 let instrumentChoice = pickRandomInstrument();
 
 flute.addEventListener('click', function() {
+    document.getElementById('flute').style.borderColor = "#ff3131";
+    document.getElementById('flute').style.boxShadow = "0 0 50px 15px #ff3131";
+
+    setTimeout(() => {
+        document.getElementById('flute').style.borderColor = "none";
+        document.getElementById('flute').style.boxShadow = "none";
+    }, 500);
+
     userSequence.push(1);
     checkForErrors();
 });
 
 maracas.addEventListener('click', function() {
+    document.getElementById('maracas').style.borderColor = "#ffc700";
+    document.getElementById('maracas').style.boxShadow = "0 0 50px 15px #ffc700";
+
+    setTimeout(() => {
+        document.getElementById('maracas').style.borderColor = "none";
+        document.getElementById('maracas').style.boxShadow = "none";
+    }, 500);
+
     userSequence.push(2);
     checkForErrors();
 });
 
 piano.addEventListener('click', function() {
+    document.getElementById('piano').style.borderColor = "#00bf63";
+    document.getElementById('piano').style.boxShadow = "0 0 50px 15px #00bf63";
+
+    setTimeout(() => {
+        document.getElementById('piano').style.borderColor = "none";
+        document.getElementById('piano').style.boxShadow = "none";
+    }, 500);
+
     userSequence.push(3);
     checkForErrors();
 });
 
 violin.addEventListener('click', function() {
+    document.getElementById('violin').style.borderColor = "#38b6ff";
+    document.getElementById('violin').style.boxShadow = "0 0 50px 15px #38b6ff";
+
+    setTimeout(() => {
+        document.getElementById('violin').style.borderColor = "none";
+        document.getElementById('violin').style.boxShadow = "none";
+    }, 500);
+
     userSequence.push(4);
     checkForErrors();
 });
@@ -201,6 +233,39 @@ function checkForErrors() {
 
 function pickAndPushInstrument() {
     instrumentChoice = pickRandomInstrument();
+    if (instrumentChoice == 1) {
+        document.getElementById('flute').style.borderColor = "#ff3131";
+        document.getElementById('flute').style.boxShadow = "0 0 50px 15px #ff3131";
+
+        setTimeout(() => {
+            document.getElementById('flute').style.borderColor = "none";
+            document.getElementById('flute').style.boxShadow = "none";
+        }, 500);
+    } else if (instrumentChoice == 2) {
+        document.getElementById('maracas').style.borderColor = "#ffc700";
+        document.getElementById('maracas').style.boxShadow = "0 0 50px 15px #ffc700";
+
+        setTimeout(() => {
+            document.getElementById('maracas').style.borderColor = "none";
+            document.getElementById('maracas').style.boxShadow = "none";
+        }, 500);
+    } else if (instrumentChoice == 3) {
+        document.getElementById('piano').style.borderColor = "#00bf63";
+        document.getElementById('piano').style.boxShadow = "0 0 50px 15px #00bf63";
+
+        setTimeout(() => {
+            document.getElementById('piano').style.borderColor = "none";
+            document.getElementById('piano').style.boxShadow = "none";
+        }, 500);
+    } else if (instrumentChoice == 4) {
+        document.getElementById('violin').style.borderColor = "#38b6ff";
+        document.getElementById('violin').style.boxShadow = "0 0 50px 15px #38b6ff";
+
+        setTimeout(() => {
+            document.getElementById('violin').style.borderColor = "none";
+            document.getElementById('violin').style.boxShadow = "none";
+        }, 500);
+    }
     sequence.push(instrumentChoice);
     console.log(instrumentChoice);
 }
