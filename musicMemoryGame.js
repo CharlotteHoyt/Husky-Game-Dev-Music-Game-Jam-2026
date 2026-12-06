@@ -192,6 +192,7 @@ function checkForErrors() {
     if (sequencesMatch(sequence, userSequence)) {
         console.log("sequences matched");
         rounds++;
+        noErrors = true; // ADDED
         playGame();
     } else {
         noErrors = false;
@@ -220,6 +221,8 @@ function playGame() {
 
     if (noErrors) {
         console.log("in no errors");
+
+        noErrors = false; // ADDED  
 
         pickAndPushInstrument();
 
