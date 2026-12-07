@@ -1,5 +1,4 @@
 let music = document.getElementById('audio');
-let start = document.getElementById('start');
 
 window.addEventListener('DOMContentLoaded', () => {
     music.play().catch((error) => {
@@ -11,7 +10,7 @@ window.addEventListener('DOMContentLoaded', () => {
             music.play();
       }, { once: true });
     });
-  });
+});
 
 let puzzles = [
     ["Prompt: You might give this place a poor review", "assets/badCafe.png", "BADCAFE", false],

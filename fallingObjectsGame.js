@@ -1,5 +1,4 @@
 let music = document.getElementById('audio');
-let start = document.getElementById('start');
 
 window.addEventListener('DOMContentLoaded', () => {
     music.play().catch((error) => {
@@ -11,7 +10,7 @@ window.addEventListener('DOMContentLoaded', () => {
             music.play();
       }, { once: true });
     });
-  });
+});
 
 startGame.addEventListener('click', function() {
     startGame.disabled = true;
