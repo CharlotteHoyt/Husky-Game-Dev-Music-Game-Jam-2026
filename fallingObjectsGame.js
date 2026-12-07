@@ -100,7 +100,7 @@ startGame.addEventListener('click', function() {
                 document.getElementById('fallingObjectsScore').style.display = 'block';
 
                 let gameOverScore = document.getElementById('fallingObjectsScore');
-                gameOverScore.textContent = "Score: " + score;
+                gameOverScore.textContent = "Score: " + points;
 
                 // alert("Game Over!");
                 /*fallingObjectsDisplayEndScreen()*/
