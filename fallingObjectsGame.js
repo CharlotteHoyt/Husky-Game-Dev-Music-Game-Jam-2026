@@ -85,7 +85,7 @@ startGame.addEventListener('click', function() {
     }, 5000); 
 
     function countdown() {
-        var seconds = 5;
+        var seconds = 45;
         function tick() {
             var timer = document.getElementById("timer");
             seconds--;
