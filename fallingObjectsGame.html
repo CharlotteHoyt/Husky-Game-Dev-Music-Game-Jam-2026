@@ -24,11 +24,21 @@
     <body>
         <a href="index.html">Home</a>
         <br>
-        <p>Falling Objects game</p>
+        <p><b>How to Play:</b> Don't be a broken record! Collect as many black records as you can before time runs out!</p>
 
         <div class="game">
-            <div class="counter" id="counter">00s</div>
-            <div class="score">00</div>
+            <div class="inARow">
+                <div class="rowItem" class="timer" id="timer">Time Left: 00s</div>
+                <div class="rowItem" class="pointScore" id="pointScore">Score: 00</div>
+            </div>
+
+            <div>
+                <div id="fallingObjectsGameOver" style="display: none;">Game Over!</div>
+                <div id="fallingObjectsScore" style="display: none;">Score: 0</div>
+            </div>
+
+            <!--<div class="timer" id="timer">00s</div>-->
+            <!--<div class="pointScore" id="pointScore">00</div>-->
         </div>
 
         <!--<script src="/fallingObjectsGame.js" defer></script>-->
