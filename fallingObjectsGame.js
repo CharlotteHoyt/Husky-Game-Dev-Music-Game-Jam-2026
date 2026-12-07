@@ -57,6 +57,7 @@ $(document).on('click', '.box', function() {
     });*/
 
     /*$(".pointScore").html(points);*/
+    
     $("#pointScore").html("Score: " + points);
     $(this).remove();
 
