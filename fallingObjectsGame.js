@@ -57,11 +57,21 @@ $(document).on('click', '.box', function() {
     });*/
 
     /*$(".pointScore").html(points);*/
-    
+
     $("#pointScore").html("Score: " + points);
     $(this).remove();
 
 });
+
+/*function fallingObjectsDisplayEndScreen() {
+    document.getElementById('fallingObjectsGameOver').style.display = 'block';
+    let finalScore = pointScore;
+    document.getElementById('fallingObjectsScore') = finalScore;
+    document.getElementById('fallingObjectsScore').style.display = 'block';
+
+    document.getElementById('timer').style.display = 'none';
+    document.getElementById('pointScore').style.display = 'none';
+}*/
 
 var runGame = setInterval(function() {
     console.log("in run game");
@@ -82,6 +92,7 @@ function countdown() {
             update();
         } else {
             alert("Game Over!");
+            /*fallingObjectsDisplayEndScreen()*/
             clearInterval(runGame);
         }
     }
