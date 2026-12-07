@@ -1,7 +1,7 @@
-var score = 0;
+var points = 0;
 var color = "blue";
 
-function random(min, max) {
+function getRandom(min, max) {
     return Math.round(Math.random() * (max - min) + min);
 }
 
@@ -14,9 +14,9 @@ function setBG() {
 }
 
 function dropBox() {
-    var length = random(100, ($(".game").width() - 100));
-    var velocity = random(850, 10000);
-    var size = random(50, 150);
+    var length = getRandom(100, ($(".game").width() - 100));
+    var velocity = getRandom(800, 10000);
+    var size = getRandom(50, 150);
     var thisBox = $("<div/>", {
         class: "box",
         style: "width:" + size + "px; height:" + size + "px; left:" + length + "px; transition: transform " + velocity + "ms linear;" 
@@ -33,7 +33,7 @@ function dropBox() {
 
     setTimeout(function() {
         thisBox.addClass("move");
-    }, random(0, 5000));
+    }, getRandom(0, 5000));
 
     thisBox.one("webkitTransitionEnd otransitionend OTransitionEnd msTransitionEnd transitionend", 
                 function(event) {
@@ -47,13 +47,19 @@ for (i = 0; i < 10; i++) {
 
 $(document).on('click', '.box', function() {
     if($(this).data("test")) {
-        score += 1;
+        points += 1;
     } else {
-        score -= 1;
+        points -= 1;
     }
 
-    $(".score").html(score);
+    /*$(document).ready(function() {
+        $(".pointScore").html(points);
+    });*/
+
+    /*$(".pointScore").html(points);*/
+    $("#pointScore").html("Score: " + points);
     $(this).remove();
+
 });
 
 var runGame = setInterval(function() {
@@ -64,11 +70,11 @@ var runGame = setInterval(function() {
     }, 5000); 
 
 function countdown() {
-    var seconds = 60;
+    var seconds = 45;
     function tick() {
-        var counter = document.getElementById("counter");
+        var timer = document.getElementById("timer");
         seconds--;
-        counter.innerHTML = (seconds < 10 ? "0" : "") + String(seconds) + "S";
+        timer.innerHTML = "Time Left: " + (seconds < 10 ? "0" : "") + String(seconds) + "S";
         if (seconds > 0) {
             setTimeout(tick, 1000);
             // draw(); 

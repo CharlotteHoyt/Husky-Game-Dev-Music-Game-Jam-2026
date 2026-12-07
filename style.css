@@ -12,14 +12,30 @@ html {
   overflow: hidden;
 }
 
-.score {
-  font-size: 500px;
+.inARow {
+    display: flex;
+    gap: 16px;
+}
+
+.rowItem {
+    flex: 1;
+    background: #e0e7ff;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.pointScore {
+  /*font-size: 500px;*/
+  font-size: 450px;
   z-index: 20;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Be Vietnam Pro", sans-serif;
   color: #d7e4d9;
-  user-select: none;
   width: 100%;
   text-align: center;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .box {
@@ -36,17 +52,19 @@ html {
   transform: translateY(120vh);
 }
 
-.counter {
+.timer {
   width: 100%;
   margin: 0 auto;
   text-align: center;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Be Vietnam Pro", sans-serif;
   color: red;
   font-weight: bold;
   padding-top: 10px;
   font-size: 20px;
   position: relative;
   z-index: 9999;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 /*# sourceMappingURL=style.css.map */
