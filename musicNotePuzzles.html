@@ -19,9 +19,34 @@
     </head>
     
     <body>
-        <a href="index.html">Home</a>
-        <br>
-        <p>Music Note Puzzles</p>
-        <p id="test">JS test</p>
+        <div class="overlay"> 
+            <div class="header">
+                <h1 class="title">Music Note Puzzles</h1>
+                <a class="returnHome" href="index.html">
+                    <button>Back to Menu</button>
+                </a>
+            </div>
+
+            <p class="center"><b>How to Play:</b> Use the key and prompt below to decode the secret messages written on the musical staff! Casing and spacing don't matter.</p>
+            <img class="musicNoteKey" src="assets/key.png" alt="">
+
+            <hr> 
+
+            <p class="center bold" id="score">Score: 0</p>
+            <p class="center bold" id="gameOver" style="display: none;">Game Over!</p>
+
+            <p class="center" id="prompt">Prompt: A playing card</p>
+            <img class="musicNotePuzzle" id="puzzle" src="assets/ace.png" alt="">
+
+            <div class="puzzleSubmission">
+                <input type="text" id="puzzleAnswer" placeholder="Enter puzzle answer"/>
+                <button id="submit">Submit</button>
+            </div>
+        </div>
+
+        <audio id="audio" loop>
+            <source src="audio/music_soundtrack_2.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
     </body>
 </html>
