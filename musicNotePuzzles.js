@@ -1,3 +1,18 @@
+let music = document.getElementById('audio');
+let start = document.getElementById('start');
+
+window.addEventListener('DOMContentLoaded', () => {
+    music.play().catch((error) => {
+        console.log('Autoplay blocked by browser. Waiting for user interaction.');
+        
+        document.addEventListener('click', () => {
+            music.loop = true;
+            music.volume = 0.5;
+            music.play();
+      }, { once: true });
+    });
+  });
+
 let puzzles = [
     ["Prompt: You might give this place a poor review", "assets/badCafe.png", "BADCAFE", false],
     ["Prompt: Something a toddler might call a hive", "assets/beeCage.png", "BEECAGE", false],

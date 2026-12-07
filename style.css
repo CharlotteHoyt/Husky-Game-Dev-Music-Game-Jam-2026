@@ -252,4 +252,30 @@ button:active {
     transform: scale(0.95);
 }
 
+#start {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15pt;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+}
+
+.start:active {
+    transform: scale(0.95);
+}
+
+#audio {
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    margin-top: 20px;
+}
+
 /*# sourceMappingURL=style.css.map */
