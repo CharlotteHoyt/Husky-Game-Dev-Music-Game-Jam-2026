@@ -22,25 +22,28 @@
     </head>
     
     <body>
-        <a href="index.html">Home</a>
-        <br>
-        <p><b>How to Play:</b> Don't be a broken record! Collect as many black records as you can before time runs out!</p>
-
-        <div class="game">
-            <div class="inARow">
-                <div class="rowItem" class="timer" id="timer">Time Left: 00s</div>
-                <div class="rowItem" class="pointScore" id="pointScore">Score: 00</div>
+        <div class="overlay"> 
+            <div class="header">
+                <h1 class="title">Falling Objects Game</h1>
+                <a class="returnHome" href="index.html">
+                    <button>Back to Menu</button>
+                </a>
             </div>
 
-            <div>
-                <div id="fallingObjectsGameOver" style="display: none;">Game Over!</div>
-                <div id="fallingObjectsScore" style="display: none;">Score: 0</div>
+            <p><b>How to Play:</b> Don't be a broken record! Collect as many black records as you can before time runs out!</p>
+            <button id="startGame" onclick="startGame()">Start Game</button>
+
+            <div class="game" id="game">
+                <div class="inARow">
+                    <div class="rowItem" class="timer" id="timer">Time Left: 00s</div>
+                    <div class="rowItem" class="pointScore" id="pointScore">Score: 00</div>
+                </div>
             </div>
 
-            <!--<div class="timer" id="timer">00s</div>-->
-            <!--<div class="pointScore" id="pointScore">00</div>-->
+            <br>
+            
+            <p class="center bold" id="fallingObjectsGameOver" style="display: none;">Game Over!</p>
+            <p class="center bold" id="fallingObjectsScore" style="display: none;">Score: 0</p>
         </div>
-
-        <!--<script src="/fallingObjectsGame.js" defer></script>-->
     </body>
 </html>
