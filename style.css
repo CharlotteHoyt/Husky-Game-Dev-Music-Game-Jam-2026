@@ -277,7 +277,7 @@ button:active {
     transform: scale(0.95);
 }
 
-#audio {
+#audio, #fluteAudio, #maracasAudio, #pianoAudio, #violinAudio {
     margin-right: auto;
     margin-left: auto;
     display: block;

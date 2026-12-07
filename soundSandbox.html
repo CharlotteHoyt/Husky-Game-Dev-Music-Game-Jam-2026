@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Husky Game Dev Music Game Jam 2026</title>
+        <meta charset="utf-8" />
+	    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <!--Link Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        
+        <!--Link the Webpage's Stylesheet-->
+        <link rel="stylesheet" href="/style.css" />
+        
+        <!--Link the Webpage's JavaScript File-->
+        <script src="/soundSandbox.js" defer></script>
+    </head>
+    
+    <body>
+        <div class="overlay"> 
+            <div class="header">
+                <h1 class="title">Sound Sandbox</h1>
+                <a class="returnHome" href="index.html">
+                    <button>Back to Menu</button>
+                </a>
+            </div>
+
+            <p class="center"><b>How to Play:</b> 000</p>
+
+            <div class="instruments">
+                <button id="flute" class="memoryGameButton" onclick="playFlute()"><img src="assets/flute.png" class="memoryGameButtonPhoto"></button>
+                <button id="maracas" class="memoryGameButton" onclick="playMaracas()"><img src="assets/maracas.png" class="memoryGameButtonPhoto"></button>
+                <button id="piano" class="memoryGameButton" onclick="playPiano()"><img src="assets/piano.png" class="memoryGameButtonPhoto"></button>
+                <button id="violin" class="memoryGameButton" onclick="playViolin()"><img src="assets/violin.png" class="memoryGameButtonPhoto"></button>
+            </div>
+        </div>
+    </body>
+
+    <audio id="fluteAudio" loop>
+        <source src="audio/flute.m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <audio id="maracasAudio" loop>
+        <source src="audio/maracas.m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <audio id="pianoAudio" loop>
+        <source src="audio/piano.m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <audio id="violinAudio" loop>
+        <source src="audio/violin.m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+</html>
