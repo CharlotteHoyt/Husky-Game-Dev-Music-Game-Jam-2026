@@ -1,21 +1,21 @@
 let puzzles = [
-    ["You might give this place a poor review", "assets/badCafe.png", "BADCAFE", false],
-    ["Something a toddler might call a hive", "assets/beeCage.png", "BEECAGE", false],
-    ["A step in a recipe", "assets/addEgg.png", "ADDEGG", false],
-    ["Don't go to the airport without it", "assets/baggage.png", "BAGGAGE", false],
-    ["Something a bunny would eat", "assets/cabbage.png", "CABBAGE", false],
-    ["Many of these make up a bracelet", "assets/bead.png", "BEAD", false],
-    ["Something that increases once a year", "assets/age.png", "AGE", false],
-    ["This wouldn't smell good", "assets/agedEgg.png", "AGEDEGG", false],
-    ["Coffee without the kick", "assets/decaf.png", "DECAF", false],
-    ["What cut flowers are bound to be", "assets/dead.png", "DEAD", false],
-    ["10 years", "assets/decade.png", "DECADE", false],
-    ["The first name of the first programmer and the last name of someone she worked closely with", "assets/adaBabbage.png", "ADABABBAGE", false],
-    ["A short version of a word synonymous with great", "assets/fab.png", "FAB", false],
-    ["Something that might have your name on it", "assets/badge.png", "BADGE", false],
-    ["A playing card", "assets/ace.png", "ACE", false],
-    ["A gym membership might have this", "assets/fee.png", "FEE", false],
-    ["Not good", "assets/bad.png", "BAD", false]
+    ["Prompt: You might give this place a poor review", "assets/badCafe.png", "BADCAFE", false],
+    ["Prompt: Something a toddler might call a hive", "assets/beeCage.png", "BEECAGE", false],
+    ["Prompt: A step in a recipe", "assets/addEgg.png", "ADDEGG", false],
+    ["Prompt: Don't go to the airport without it", "assets/baggage.png", "BAGGAGE", false],
+    ["Prompt: Something a bunny would eat", "assets/cabbage.png", "CABBAGE", false],
+    ["Prompt: Many of these make up a bracelet", "assets/bead.png", "BEAD", false],
+    ["Prompt: Something that increases once a year", "assets/age.png", "AGE", false],
+    ["Prompt: This wouldn't smell good", "assets/agedEgg.png", "AGEDEGG", false],
+    ["Prompt: Coffee without the kick", "assets/decaf.png", "DECAF", false],
+    ["Prompt: What cut flowers are bound to be", "assets/dead.png", "DEAD", false],
+    ["Prompt: 10 years", "assets/decade.png", "DECADE", false],
+    ["Prompt: The first name of the first programmer and the last name of someone she worked closely with", "assets/adaBabbage.png", "ADABABBAGE", false],
+    ["Prompt: A short version of a word synonymous with great", "assets/fab.png", "FAB", false],
+    ["Prompt: Something that might have your name on it", "assets/badge.png", "BADGE", false],
+    ["Prompt: A playing card", "assets/ace.png", "ACE", false],
+    ["Prompt: A gym membership might have this", "assets/fee.png", "FEE", false],
+    ["Prompt: Not good", "assets/bad.png", "BAD", false]
 ]
 
 let score = document.getElementById('score');

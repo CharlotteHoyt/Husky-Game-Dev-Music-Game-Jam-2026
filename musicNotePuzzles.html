@@ -19,21 +19,27 @@
     </head>
     
     <body>
-        <a href="index.html">Home</a>
-        <br>
-        <p>Music Note Puzzles</p>
+        <div class="overlay"> 
+            <h1 class="title">Music Note Puzzles</h1>
+            <a class="returnHome" href="index.html">
+                <button>Back to Menu</button>
+            </a>
 
-        <p>Key:</p>
-        <img src="assets/key.png" alt="">
+            <!-- <button id="returnHome"><a href="index.html">Back to Menu</a></button> -->
 
-        <p id="score">Score: 0</p>
-        <p id="gameOver" style="display: none;">Game Over!</p>
+            <p class="center">Use the key and prompt below to decode the secret messages written on the musical staff! Casing and spacing don't matter.</p>
 
-        <p id="prompt">A playing card</p>
-        <img id="puzzle" src="assets/ace.png" alt="">
-        <br>
-        <input type="text" id="puzzleAnswer" placeholder="Enter puzzle answer"/>
-        <button id="submit">Submit</button>
-        <br><br>
+            <img class="musicNoteKey" src="assets/key.png" alt="">
+            <p class="center bold" id="score">Score: 0</p>
+            <p class="center bold" id="gameOver" style="display: none;">Game Over!</p>
+
+            <p class="center" id="prompt">Prompt: A playing card</p>
+            <img class="musicNotePuzzle" id="puzzle" src="assets/ace.png" alt="">
+
+            <div class="puzzleSubmission">
+                <input type="text" id="puzzleAnswer" placeholder="Enter puzzle answer"/>
+                <button id="submit">Submit</button>
+            </div>
+        </div>
     </body>
 </html>

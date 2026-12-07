@@ -4,6 +4,83 @@ html {
   width: 100%;
 }
 
+body {
+    background-image: url("assets/sheetMusic.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+p {
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+img {
+    -webkit-user-drag: none;
+    user-drag: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.title {
+    text-align: center;
+}
+
+.gameMenu {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.gameLink {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15pt;
+}
+
+.gameLink:active {
+    transform: scale(0.95);
+}
+
+.gameLink a {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 20px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.gameLink button {
+    all: unset;
+}
+
+.overlay {
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 900px;
+    height: auto;
+    min-height: 600px;
+    padding: 15px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
 .game {
   background: #efefef;
   width: 100%;
@@ -33,7 +110,7 @@ html {
 }
 
 .move {
-  transform: translateY(120vh);
+    transform: translateY(120vh);
 }
 
 .counter {
@@ -47,6 +124,104 @@ html {
   font-size: 20px;
   position: relative;
   z-index: 9999;
+}
+
+.musicNoteKey, .musicNotePuzzle {
+    height: 150px;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+}
+
+.center {
+    text-align: center;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.puzzleSubmission {
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    text-align: center;
+}
+
+#puzzleAnswer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 14px;
+}
+
+#submit {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 14px;
+}
+
+/* #returnHome {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: -10px;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+}
+
+#returnHome a {
+    text-decoration: none;
+    color: #ffffff;
+} */
+
+.returnHome {
+    background-color: #000000;
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: -10px;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    font-size: 14px;
+    max-width: 95px;
+    text-align: center;
+}
+
+.returnHome button {
+    all: unset;
+}
+
+.returnHome:active {
+   transform: scale(0.95); 
+}
+
+.returnHome button:active {
+    transform: scale(1);
+}
+
+button {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:active {
+    transform: scale(0.95);
 }
 
 /*# sourceMappingURL=style.css.map */
