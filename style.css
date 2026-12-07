@@ -294,22 +294,22 @@ button:active {
     border: none;
 }
 
-#flute:active {
+#flute img:active {
     border-color: #ff3131;
     box-shadow: 0 0 50px 15px #ff3131;
 }
 
-#maracas:active {
+#maracas img:active {
     border-color: #ffc700;
     box-shadow: 0 0 50px 15px #ffc700;
 }
 
-#piano:active {
+#piano img:active {
     border-color: #00bf63;
     box-shadow: 0 0 50px 15px #00bf63;
 }
 
-#violin:active {
+#violin img:active {
     border-color: #38b6ff;
     box-shadow: 0 0 50px 15px #38b6ff;
 }
@@ -323,6 +323,8 @@ button:active {
     display: flex;
     justify-content: center;
     gap: 0px 20px;
+    height: 400px;
+    align-items: center;
 }
 
 /*# sourceMappingURL=style.css.map */
