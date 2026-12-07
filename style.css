@@ -155,6 +155,10 @@ img {
     text-align: center;
 }
 
+#prompt {
+    text-transform: uppercase;
+}
+
 #puzzleAnswer {
     background-color: #000000;
     color: #ffffff;
