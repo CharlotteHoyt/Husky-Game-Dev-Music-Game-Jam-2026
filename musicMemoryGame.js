@@ -97,14 +97,6 @@ function sequencesMatch(sequence, userSequence) {
         return false;
     }
 
-    // for (let i = 0; i < sequence.length; i++) {
-    //     if (sequence[i] != userSequence[i]) {
-    //         return false
-    //     }
-    // }
-
-    // return true;
-
     return sequence.every((value, index) => value === userSequence[index]);
 }   
 
@@ -112,7 +104,7 @@ function checkForErrors() {
     if (sequencesMatch(sequence, userSequence)) {
         console.log("sequences matched");
         rounds++;
-        noErrors = true; // ADDED
+        noErrors = true;
         playGame();
     } else {
         noErrors = false;
@@ -159,15 +151,6 @@ function pickAndPushInstrument() {
 }
 
 function playGame() {
-    // while (noErrors) {
-    //     pickAndPushInstrument();
-
-    //     console.log("sequence length: " + sequence.length);
-    //     console.log("user sequence length: " + userSequence.length);
-
-    //     checkForErrors();
-    // }
-
     console.log("in play game");
 
     console.log("no errors: " + noErrors);
@@ -175,7 +158,7 @@ function playGame() {
     if (noErrors) {
         console.log("in no errors");
 
-        noErrors = false; // ADDED  
+        noErrors = false;
 
         pickAndPushInstrument();
 
@@ -183,6 +166,5 @@ function playGame() {
         console.log("user sequence length: " + userSequence.length);
 
         checkForErrors();
-        //playGame();
     }
 }

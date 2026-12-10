@@ -70,26 +70,10 @@ startGame.addEventListener('click', function() {
             points -= 1;
         }
 
-        /*$(document).ready(function() {
-            $(".pointScore").html(points);
-        });*/
-
-        /*$(".pointScore").html(points);*/
-
         $("#pointScore").html("Score: " + points);
         $(this).remove();
 
     });
-
-    /*function fallingObjectsDisplayEndScreen() {
-        document.getElementById('fallingObjectsGameOver').style.display = 'block';
-        let finalScore = pointScore;
-        document.getElementById('fallingObjectsScore') = finalScore;
-        document.getElementById('fallingObjectsScore').style.display = 'block';
-
-        document.getElementById('timer').style.display = 'none';
-        document.getElementById('pointScore').style.display = 'none';
-    }*/
 
     var runGame = setInterval(function() {
         console.log("in run game");
@@ -106,8 +90,6 @@ startGame.addEventListener('click', function() {
             timer.innerHTML = "Time Left: " + (seconds < 10 ? "0" : "") + String(seconds) + "S";
             if (seconds > 0) {
                 setTimeout(tick, 1000);
-                // draw(); 
-                // update();
             } else {
                 document.getElementById('game').style.display = 'none';
                 document.getElementById('fallingObjectsGameOver').style.display = 'block';
@@ -115,10 +97,6 @@ startGame.addEventListener('click', function() {
 
                 let gameOverScore = document.getElementById('fallingObjectsScore');
                 gameOverScore.textContent = "Score: " + points;
-
-                // alert("Game Over!");
-                /*fallingObjectsDisplayEndScreen()*/
-                // clearInterval(runGame);
             }
         }
 
